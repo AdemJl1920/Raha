@@ -1,0 +1,16 @@
+LIVRABLE 5 - DEPOT GIT (a faire dans l'Invite de commandes)
+
+1. Le fichier .gitignore est deja dans Desktop\Raha (a cote de README.md) : il exclut videos, temoignages et PDF du hackathon.
+2. Creer un depot PRIVE vide sur github.com, nomme raha, sans README.
+3. Dans l'Invite de commandes :
+
+cd /d "C:\Users\Adem Jelali\OneDrive\Desktop\Raha"
+git init
+git add .
+git commit -m "Raha - SSTHack 2026"
+git branch -M main
+git remote add origin https://github.com/TON_NOM/raha.git
+git push -u origin main
+
+4. Ajouter les membres du jury comme collaborateurs, ou deposer le lien si le formulaire le demande.
+Ne jamais ajouter les videos, temoignages ou PDF du hackathon.

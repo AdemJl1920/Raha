@@ -1,0 +1,18 @@
+RAPPORT DU MODELE RAHA
+Personnes : 2000 | lignes : 50000
+Test sur 400 personnes jamais vues
+
+Erreur moyenne par angle (degres) et accord du score par zone :
+  epaule   erreur  2.81 deg | score identique  94.1 %
+  coude    erreur  3.65 deg | score identique  93.1 %
+  poignet  erreur  1.79 deg | score identique  91.2 %
+  cou      erreur  1.07 deg | score identique  94.4 %
+  tronc    erreur  0.51 deg | score identique  94.0 %
+
+Importance des variables (ce qui pese le plus sur les angles) :
+  hauteur_prise    65.0 %
+  distance         22.4 %
+  hauteur_epaule   10.1 %
+  taille            2.2 %
+  avant_bras        0.1 %
+  bras              0.1 %

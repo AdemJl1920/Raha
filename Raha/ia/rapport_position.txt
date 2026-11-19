@@ -1,0 +1,33 @@
+RAPPORT DU MODELE DE POSITION RAHA
+Cas : 20000 | personnes : 2000
+Test sur 400 personnes jamais vues (4000 cas)
+
+Erreur moyenne par dimension (cm) :
+  tapis_hauteur       0.70
+  tapis_distance      1.15
+  goulotte_hauteur    0.97
+  goulotte_distance   1.34
+  support_hauteur     0.70
+  support_distance    1.18
+  avance              0.40
+  plateforme          0.00
+
+Postes predits rejoues dans le moteur biomecanique exact (5 gestes) :
+                              limites respectees   sans zone rouge  alertes/cycle
+  Poste actuel (video)                     90.1%              0.0%          13.58
+  Poste moyen unique                       99.7%             39.5%           8.95
+  Modele seul                             100.0%             80.7%           9.48
+  Modele + garde-fou                      100.0%             97.6%           9.47
+  Recherche exhaustive                    100.0%             94.8%           9.09
+
+Importance des variables :
+  hauteur_epaule      76.3 %
+  taille              18.6 %
+  bras                 3.7 %
+  avant_bras           0.7 %
+  main                 0.4 %
+  poids_coude          0.1 %
+  poids_cou            0.1 %
+  limite_epaule        0.0 %
+
+Limite : donnees simulees. Le modele reduit une exposition calculee ; il ne garantit pas l'absence de TMS.
